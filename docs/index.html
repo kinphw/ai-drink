@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI드링크 — AI를 잘 쓰게 도와주는 스타터팩 | AI Drink</title>
+<meta name="description" content="AI를 잘 쓰고 싶지만 잘 모르겠는 사람이 꽂으면 잘 쓸 수 있게 알아서 도와주는 스타터팩! 무료 · 한국어/English · 모든 종류의 피드백 환영">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kinphw.github.io/ai-drink/">
+<meta property="og:title" content="AI드링크 · AI Drink — 꽂으면 알아서 도와주는 AI 스타터팩">
+<meta property="og:description" content="AI를 잘 쓰고 싶지만 잘 모르겠다면, 꽂기만 하세요. 내 컴퓨터의 AI가 알아서 환경을 짓고 개선해 줍니다. 무료 · 한국어/English">
+<meta property="og:image" content="https://kinphw.github.io/ai-drink/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/penguin.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{--cream:#FBF4E6;--blue:#1F55B5;--blue-d:#163F86;--red:#E0393E;--ink:#1D2433;--muted:#5B6475;--line:#E7DCC6;--card:#FFFDF8}
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;line-height:1.6;word-break:keep-all}
+  html[lang=ko] .en, html[lang=en] .ko{display:none!important}
+  a{color:var(--blue)}
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px}
+  header.top{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+  .brand{font-weight:800;color:var(--blue);font-size:18px;text-decoration:none}
+  .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card)}
+  .lang button{border:0;background:none;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer;color:var(--muted)}
+  .lang button[aria-pressed=true]{background:var(--blue);color:#fff}
+  .hero{text-align:center;padding:8px 0 28px}
+  .hero img{width:100%;max-width:760px;border-radius:18px;display:block;margin:0 auto}
+  h1{font-size:clamp(34px,6vw,54px);line-height:1.15;margin:22px 0 6px;color:var(--blue);letter-spacing:-.02em}
+  h1 small{display:block;font-size:.42em;color:var(--muted);font-weight:600;letter-spacing:0;margin-top:6px}
+  .tagline{font-size:clamp(19px,3vw,25px);font-weight:700;margin:16px auto 6px;max-width:680px}
+  .tagline em{font-style:normal;color:var(--red)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0 22px;padding:0;list-style:none}
+  .chips li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--muted)}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:15px 26px;border-radius:14px;font-weight:700;font-size:18px;text-decoration:none}
+  .btn.primary{background:var(--red);color:#fff;box-shadow:0 6px 0 #A9242A}
+  .btn.primary:active{transform:translateY(3px);box-shadow:0 3px 0 #A9242A}
+  .btn.ghost{background:var(--card);color:var(--blue);border:2px solid var(--blue)}
+  .ver{font-size:13px;color:var(--muted);margin-top:10px}
+  section{padding:30px 0;border-top:1px solid var(--line)}
+  h2{font-size:24px;margin:0 0 16px;color:var(--blue-d)}
+  .steps{display:grid;gap:14px;counter-reset:s;padding:0;margin:0;list-style:none}
+  .steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px 16px 64px;position:relative}
+  .steps li::before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;display:grid;place-items:center}
+  .steps b{font-size:18px}
+  .steps p{margin:4px 0 0;color:var(--muted)}
+  .apps{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;padding:0;list-style:none}
+  .apps li{all:unset;background:#EEF3FC;color:var(--blue-d);border-radius:8px;padding:3px 10px;font-size:14px}
+  .pengu{display:flex;gap:16px;align-items:center;margin-top:16px}
+  .pengu img{width:84px;height:84px;object-fit:cover;border-radius:50%;border:3px solid var(--blue)}
+  .note{background:#FFF0F0;border:1px solid #F3C9CB;border-radius:14px;padding:12px 16px;margin-top:14px;font-size:15px}
+  .must{background:#EEF3FC;border:2px solid var(--blue);border-radius:18px;padding:20px}
+  .must h2{margin-bottom:8px}
+  .must ul{margin:10px 0 0;padding-left:20px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .card b{display:block;color:var(--blue-d)}
+  .card span{color:var(--muted);font-size:15px}
+  .muted{color:var(--muted)}
+  ul.plain{padding-left:20px;margin:0}
+  ul.plain li{margin:4px 0}
+  .fb{background:var(--blue);color:#fff;border-radius:18px;padding:22px}
+  .fb h2{color:#fff}
+  .fb a{color:#fff;font-weight:700}
+  footer{padding:26px 0 40px;color:var(--muted);font-size:14px;text-align:center}
+  @media (max-width:520px){.btn{width:100%;justify-content:center}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./">🐧🥤 <span class="ko">AI드링크</span><span class="en">AI Drink</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ko">한국어</button>
+      <button type="button" data-lang="en">English</button>
+    </div>
+  </header>
+
+  <div class="hero">
+    <img src="assets/hero.jpg" alt="" width="1200" height="660">
+    <h1><span class="ko">AI드링크</span><span class="en">AI Drink</span>
+      <small class="ko">AI 윤활유 · 베타</small><small class="en">a lubricant for your AI · beta</small></h1>
+    <p class="tagline ko">AI를 잘 쓰고 싶지만 잘 모르겠는 사람이 <em>꽂으면</em> 잘 쓸 수 있게 알아서 도와주는 스타터팩!</p>
+    <p class="tagline en">Want to use AI well but not sure how? <em>Plug in</em> this starter pack and it helps you get there on its own.</p>
+    <ul class="chips">
+      <li class="ko">무료</li><li class="en">Free</li>
+      <li class="ko">실행 파일 없음</li><li class="en">No executables</li>
+      <li>한국어 · English</li>
+      <li class="ko">모든 종류의 피드백 환영</li><li class="en">All kinds of feedback welcome</li>
+    </ul>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/kinphw/ai-drink/releases/latest/download/AI-Drink-core.zip">⬇ <span class="ko">무료로 받기 (zip)</span><span class="en">Download free (zip)</span></a>
+      <a class="btn ghost" href="https://github.com/kinphw/ai-drink"><span class="ko">GitHub에서 내용 보기</span><span class="en">See what's inside on GitHub</span></a>
+    </div>
+    <p class="ver" id="ver"></p>
+  </div>
+
+  <section>
+    <h2><span class="ko">꽂는 법 — 세 단계</span><span class="en">How to plug it in: three steps</span></h2>
+    <ol class="steps">
+      <li><b class="ko">내 컴퓨터용 AI 앱을 하나 준비해요</b><b class="en">Get an AI app that runs on your computer</b>
+        <p class="ko">셋 중 무엇이든 돼요. 이미 쓰는 게 있으면 그걸로.</p><p class="en">Any one of these. If you already use one, use that.</p>
+        <ul class="apps">
+          <li><a href="https://claude.ai/download">Claude <span class="ko">데스크톱 앱 · Code 탭 (유료 Pro 이상)</span><span class="en">desktop app · Code tab (paid Pro or higher)</span></a></li>
+          <li>Codex</li><li>Antigravity</li>
+        </ul></li>
+      <li><b class="ko">받은 zip을 그 앱 대화창에 끌어다 놓고 「설치해줘」</b><b class="en">Drag the zip into the app's chat and say "install this"</b>
+        <p class="ko">압축 풀기부터 설치까지 AI가 해요. 처음에 한국어/English 중 무엇으로 할지 물어봐요.</p><p class="en">The AI unzips and installs everything. It first asks whether to continue in English or Korean.</p></li>
+      <li><b class="ko">펭귄이 반기면 시작! AI가 묻는 말에 답하면 끝</b><b class="en">A penguin says hi, then just answer the AI's questions</b>
+        <p class="ko">무슨 일을 하는지 묻고, 필요한 것부터 내 컴퓨터에 맞춰 지어 줘요. 설치하거나 설정을 바꿀 땐 꼭 먼저 물어봐요.</p><p class="en">It asks what you do and builds what you need first, fitted to your computer. It always asks before installing anything or changing settings.</p></li>
+    </ol>
+    <div class="pengu"><img src="assets/penguin.jpg" alt="penguin">
+      <p class="muted ko">이 친구가 반겨 주면 시작된 거예요. 다 끝나면 AI가 알려 줘요.</p><p class="muted en">When this little guy shows up, it has started. The AI tells you when it's done.</p></div>
+    <p class="note ko">⚠ claude.ai·chatgpt.com 같은 <b>웹 채팅에서는 안 돼요.</b> 내 컴퓨터에 환경을 짓는 거라 내 컴퓨터에서 도는 AI 앱이 필요해요.</p>
+    <p class="note en">⚠ It <b>doesn't work in web chats</b> like claude.ai or chatgpt.com. It builds a workspace on your computer, so it needs an AI app running locally.</p>
+  </section>
+
+  <section>
+    <div class="must">
+      <h2>📱 <span class="ko">폰으로 쓰기 — 꼭 해 두세요</span><span class="en">Using it from your phone — please set this up</span></h2>
+      <p class="ko">평소 폰으로 AI를 쓰시죠? 그런데 <b>폰 Claude 앱에서 새 채팅을 열면, 드링크로 만든 환경은 쓰이지 않아요.</b> 지금까지 쓰던 웹 AI와 똑같아요. 폰을 <b>내 컴퓨터의 리모컨</b>으로 연결해 두면 밖에서도 내 폴더·내 지침·내 자료로 일을 시킬 수 있어요. 설치 마지막에 AI가 같이 해 줘요(2분).</p>
+      <p class="en">You probably use AI on your phone. But <b>a new chat in the Claude phone app won't use the workspace this builds</b>. It's plain web AI. Connect your phone as <b>a remote control for your computer</b> and you can send work to your own folders, instructions and files from anywhere. The AI sets this up with you at the end of the install (about 2 minutes).</p>
+      <ul>
+        <li class="ko">컴퓨터는 켜 두고 잠들지 않게 (Claude 앱 설정 + 전원 설정)</li><li class="en">Keep the computer on and awake (Claude app setting + power settings)</li>
+        <li class="ko">폰에 Claude 앱 → 같은 계정 로그인 → 데스크톱 앱에서 원격 제어(Remote Control) 켜기</li><li class="en">Claude app on your phone → same account → turn on Remote Control in the desktop app</li>
+        <li class="ko">폰에서는 새 채팅이 아니라 <b>내 컴퓨터와 이어진 세션</b>을 열어요</li><li class="en">On the phone, open <b>the session connected to your computer</b>, not a new chat</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="ko">꽂으면 생기는 것</span><span class="en">What you get</span></h2>
+    <div class="grid">
+      <div class="card"><b class="ko">내 컴퓨터 연결</b><b class="en">Connect your computer</b><span class="ko">AI가 내 폴더의 파일을 직접 읽고 정리하고, 결과 파일을 만들어 둬요</span><span class="en">The AI reads, organizes and saves files in your folders</span></div>
+      <div class="card"><b class="ko">내 일 알려 두기</b><b class="en">Teach it your work</b><span class="ko">하는 일과 문서 기준을 지침으로 박아 둬요 — 매번 설명 안 해도 돼요</span><span class="en">Your job and document rules saved as instructions, so you stop re-explaining</span></div>
+      <div class="card"><b class="ko">MCP 연결</b><b class="en">MCP connections</b><span class="ko">법령·통계·공시 같은 공개 데이터를 대화 중에 직접 찾아와요</span><span class="en">Public data (laws, statistics, filings) looked up right in the chat</span></div>
+      <div class="card"><b class="ko">내 문서 검색(RAG)</b><b class="en">Search your documents (RAG)</b><span class="ko">쌓아 둔 내 문서에서 뜻으로 찾아 근거로 써요</span><span class="en">Finds things in your own documents by meaning and cites them</span></div>
+      <div class="card"><b class="ko">자동 수집</b><b class="en">Auto-collect</b><span class="ko">매일 보는 사이트 자료를 알아서 모아 둬요</span><span class="en">Gathers material from sites you check every day</span></div>
+      <div class="card"><b class="ko">폰으로 원격</b><b class="en">Remote from your phone</b><span class="ko">자리를 비워도 폰으로 내 컴퓨터의 AI에게 일을 시켜요</span><span class="en">Send work to your computer's AI from your phone</span></div>
+      <div class="card"><b class="ko">AI 3사 릴레이</b><b class="en">Three-AI relay</b><span class="ko">Claude·ChatGPT(Codex)·Gemini가 서로 검토해요</span><span class="en">Claude, ChatGPT (Codex) and Gemini review each other</span></div>
+      <div class="card"><b class="ko">이미 쓰는 환경 점검</b><b class="en">Check your existing setup</b><span class="ko">「내 환경 점검해 줘」 — 개선안을 표로 보여 주고 고른 것만 백업 후 적용</span><span class="en">"Check my setup": improvements in a table, only the ones you pick are applied, after a backup</span></div>
+    </div>
+    <p class="muted ko" style="margin-top:14px">MCP·RAG 같은 말이 낯설어도 괜찮아요. 알 필요 없이 꽂기만 하면 AI가 알아서 내 환경에 맞춰 짓고 개선해 줘요. 전부 할 필요도 없어요 — 필요한 것부터.</p>
+    <p class="muted en" style="margin-top:14px">Never heard of MCP or RAG? That's fine. You don't need to know any of it: plug it in and the AI builds and improves your setup for you, starting with what you need.</p>
+  </section>
+
+  <section>
+    <h2><span class="ko">안심하고</span><span class="en">Safety</span></h2>
+    <ul class="plain ko">
+      <li>실행 파일이 없어요. 들어 있는 건 AI가 읽는 설계도와 안내뿐이고, <a href="https://github.com/kinphw/ai-drink/tree/main/AI%EB%93%9C%EB%A7%81%ED%81%AC_%EC%BD%94%EC%96%B4">전부 GitHub에서 미리 읽어 볼 수 있어요</a>.</li>
+      <li>결제·가입·비밀번호 입력은 AI가 대신하지 않아요.</li>
+      <li>회사 컴퓨터라면 회사의 AI·보안 정책을 먼저 확인하세요. 처음엔 개인 컴퓨터를 권해요.</li>
+      <li>Windows + Claude 데스크톱 앱(Code 탭)에서 확인했어요. Codex·Antigravity·macOS는 AI가 맞춰 진행하는 실험적 지원이에요.</li>
+    </ul>
+    <ul class="plain en">
+      <li>No executables. It holds only blueprints and guidance for the AI, and <a href="https://github.com/kinphw/ai-drink/tree/main/AI%EB%93%9C%EB%A7%81%ED%81%AC_%EC%BD%94%EC%96%B4">you can read all of it on GitHub first</a> (guides are in Korean; the AI speaks your language).</li>
+      <li>The AI never pays, signs up or types passwords for you.</li>
+      <li>On a work computer, check your company's AI and security policy first. A personal computer is a good place to start.</li>
+      <li>Tested on Windows with the Claude desktop app (Code tab). Codex, Antigravity and macOS are experimental: the AI adapts the steps.</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="fb">
+      <h2><span class="ko">모든 종류의 피드백 환영</span><span class="en">All kinds of feedback welcome</span></h2>
+      <p class="ko">설치를 마치면, 그리고 일주일쯤 뒤에 AI가 작성자에게 의견을 보낼지 물어봐요. 보낼 내용을 다 보여 주고 「보내기」라고 해야만 가요(이름·연락처·업무 내용은 안 넣어요). 「피드백 전부 꺼 줘」 한 마디면 다시 안 물어요.<br>칭찬도 불만도 막힌 곳도 다 좋아요 → <a href="https://github.com/kinphw/ai-drink/issues">GitHub Issues</a></p>
+      <p class="en">After installing, and again about a week later, the AI asks whether to send feedback to the author. It shows you everything first and sends only when you say "send" (no names, contacts or work content). Say "turn off all feedback" and it won't ask again.<br>Praise, complaints, where you got stuck: all welcome → <a href="https://github.com/kinphw/ai-drink/issues">GitHub Issues</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p class="ko">만든 사람: AI를 공기처럼 쓰는 코딩하는 회계사 · <a href="https://github.com/kinphw">kinphw</a> · 글은 MIT</p>
+    <p class="en">Made by an accountant who codes and uses AI like air · <a href="https://github.com/kinphw">kinphw</a> · text under MIT</p>
+  </footer>
+</div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search).get('lang');
+  var saved=null; try{saved=localStorage.getItem('aidrink-lang')}catch(e){}
+  var lang=q||saved||((navigator.language||'').toLowerCase().indexOf('ko')===0?'ko':'en');
+  function set(l){
+    document.documentElement.lang=l;
+    document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l)});
+    try{localStorage.setItem('aidrink-lang',l)}catch(e){}
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.lang)})});
+  set(lang==='en'?'en':'ko');
+  fetch('https://api.github.com/repos/kinphw/ai-drink/releases/latest').then(function(r){return r.ok?r.json():null}).then(function(j){
+    if(!j||!j.tag_name)return;
+    var el=document.getElementById('ver');
+    el.innerHTML='<span class="ko">최신판 '+j.tag_name+' · </span><span class="en">Latest '+j.tag_name+' · </span><a href="'+j.html_url+'"><span class="ko">이번 판에서 바뀐 것</span><span class="en">what\'s new</span></a>';
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
