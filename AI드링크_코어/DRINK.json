@@ -3,7 +3,7 @@
   "name": "ai-drink",
   "title": "AI드링크_코어",
   "kind": "core",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "skill": "ai-drink",
   "author": {
     "id": "kinphw",
@@ -13,13 +13,13 @@
   "files": [
     {
       "path": "README.md",
-      "sha256": "b57ca36707dc5b3e35487daa989d96635bd299bbe3fbaf158dcd1761e19ffc85",
-      "size": 6870
+      "sha256": "960034ac2966eaf54cc28f3124d5a795ae9a2cdec8fd69034a2da149973cb432",
+      "size": 7427
     },
     {
       "path": "설치안내.md",
-      "sha256": "32fd9a6198d5e6e9c555e5d4efdd59e8f8b215381f88a76382bb939147abfe03",
-      "size": 7048
+      "sha256": "c4a7f570845804fe3fbdd2fbc7a32e71f74151861d21b2e15c83437a3fc7c77a",
+      "size": 8306
     },
     {
       "path": "ai-drink/SKILL.md",
@@ -63,8 +63,8 @@
     },
     {
       "path": "ai-drink/가이드/06_원격사용.md",
-      "sha256": "786f6bdfc80cc390519a180a9d00b44fd5b79055daca99c2f0ec508ed37724e1",
-      "size": 8208
+      "sha256": "b84dfaaaa1c93ac2378a171fa8e930cf42464d10ddb7bb5d244b8f49bd5075cd",
+      "size": 8619
     },
     {
       "path": "ai-drink/가이드/07_3벤더릴레이.md",
@@ -93,8 +93,8 @@
     },
     {
       "path": "ai-drink/드링크/변경이력.md",
-      "sha256": "f6a9ff39c3345d57228a1ac1a74ae2aeb6667433219c9e693aae294e7338cb45",
-      "size": 7756
+      "sha256": "608a3f0d15136d06cb77325c17f978cd903025762c898e9dd61683d95d4fbcf4",
+      "size": 8721
     },
     {
       "path": "ai-drink/드링크/설치업데이트절차.md",
@@ -113,8 +113,8 @@
     },
     {
       "path": "ai-drink/드링크/환경구축.md",
-      "sha256": "7ab60fed0f31d51dbd6007f3ede477a899fb5189389e6424b9236e16d99dc745",
-      "size": 9787
+      "sha256": "d49a1fc43722ed89302df524fa55222baa89a3220aa8df15a13a720a3f27a108",
+      "size": 10038
     },
     {
       "path": "판이력/0.1.0.json",
@@ -140,6 +140,11 @@
       "path": "판이력/0.3.2.json",
       "sha256": "53efc49356a59e468c7a633173dfba7fa6eb9e93709f36b51596b0e3b5a07b0a",
       "size": 7995
+    },
+    {
+      "path": "판이력/0.3.3.json",
+      "sha256": "ffe168e0a31d05c07a8353346143aa9da9cf94d3a6e341fda90b8905a8f859d3",
+      "size": 8333
     },
     {
       "path": "판이력/0.1.0/ai-drink/가이드/01_데스크톱앱과로컬폴더.md",
@@ -240,6 +245,21 @@
       "path": "판이력/0.3.2/ai-drink/드링크/변경이력.md",
       "sha256": "d66610e48a3c3156b946ef589eded4f1a72e350e4aa3c72290f895328862fee4",
       "size": 7203
+    },
+    {
+      "path": "판이력/0.3.3/ai-drink/가이드/06_원격사용.md",
+      "sha256": "786f6bdfc80cc390519a180a9d00b44fd5b79055daca99c2f0ec508ed37724e1",
+      "size": 8208
+    },
+    {
+      "path": "판이력/0.3.3/ai-drink/드링크/변경이력.md",
+      "sha256": "f6a9ff39c3345d57228a1ac1a74ae2aeb6667433219c9e693aae294e7338cb45",
+      "size": 7756
+    },
+    {
+      "path": "판이력/0.3.3/ai-drink/드링크/환경구축.md",
+      "sha256": "7ab60fed0f31d51dbd6007f3ede477a899fb5189389e6424b9236e16d99dc745",
+      "size": 9787
     }
   ]
 }
