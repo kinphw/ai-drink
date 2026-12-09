@@ -1,6 +1,6 @@
 # AI드링크: AI 환경 구축 스타터 드링크 (베타)
 
-[English](README.md) · **한국어**
+[English](README.md) · **한국어** · **소개 페이지: https://kinphw.github.io/ai-drink/**
 
 ![AI드링크 — AI윤활유](AI드링크_코어/ai-drink/assets/cover.png)
 

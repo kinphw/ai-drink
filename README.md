@@ -1,6 +1,6 @@
 # AI Drink: a starter for building your own AI workspace (beta)
 
-**English** · [한국어](README.ko.md)
+**English** · [한국어](README.ko.md) · **Website: https://kinphw.github.io/ai-drink/**
 
 ![AI Drink](AI드링크_코어/ai-drink/assets/cover.png)
 
