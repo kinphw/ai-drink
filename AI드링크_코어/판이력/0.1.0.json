@@ -1,0 +1,131 @@
+{
+  "drink_spec": "0.1.0",
+  "name": "ai-drink",
+  "title": "AI드링크_코어",
+  "kind": "core",
+  "series": "public",
+  "version": "0.1.0",
+  "skill": "ai-drink",
+  "author": {
+    "id": "kinphw",
+    "url": "https://github.com/kinphw"
+  },
+  "released": "2026-12-09",
+  "files": [
+    {
+      "path": "README.en.md",
+      "sha256": "3f63e588d8098c6eb741733da354227a3a8c4094d733d0d30d5c5ecc9a997a51",
+      "size": 7571
+    },
+    {
+      "path": "README.md",
+      "sha256": "e7db1762603d417295db86c5f20e6dfcc7cd3e1751271f1892537500338864ea",
+      "size": 9248
+    },
+    {
+      "path": "설치안내.md",
+      "sha256": "b5abe535c64d96b16d3df5b1d894b0c4196bc1b7c801fefff6c569e32867c4a6",
+      "size": 8936
+    },
+    {
+      "path": "ai-drink/SKILL.md",
+      "sha256": "03d90f40d917baac56ab2683a71f9f84c91b95e5ecb8da773b995c8871e4e1b9",
+      "size": 10431
+    },
+    {
+      "path": "ai-drink/assets/cover.png",
+      "sha256": "022b755077c868226684bb410341f125f8df5327641056fa9ce2e21ca957fc6a",
+      "size": 1293430
+    },
+    {
+      "path": "ai-drink/assets/penguin.png",
+      "sha256": "1a53632c7dbd3b4cc3ebb030a872b14891cf35ad36a15f7b451190a926ef7313",
+      "size": 426845
+    },
+    {
+      "path": "ai-drink/가이드/01_데스크톱앱과로컬폴더.md",
+      "sha256": "e077b9050fe14814c2b84ec78bbadc953579bb5fd0677853c235f5a8dbde96e7",
+      "size": 5226
+    },
+    {
+      "path": "ai-drink/가이드/02_작업유형명시.md",
+      "sha256": "bb3b98d34c9b8f840f6ab9d2311fc546f45baed8a265b7593c624ee02d06deb8",
+      "size": 7431
+    },
+    {
+      "path": "ai-drink/가이드/03_MCP연결.md",
+      "sha256": "7840100f8883195a988b45303611025623c8994709559b63925fa439c931f142",
+      "size": 7238
+    },
+    {
+      "path": "ai-drink/가이드/04_로컬RAG.md",
+      "sha256": "db31798065106fbce5ebfe28f3d28863487eecbd9f707933c78c045a65e87cea",
+      "size": 6117
+    },
+    {
+      "path": "ai-drink/가이드/05_크롤링적재.md",
+      "sha256": "57ff6e028a23a631d38882130fa92c38d3dab78268dd06dfbc6e41eac1921627",
+      "size": 6338
+    },
+    {
+      "path": "ai-drink/가이드/06_원격사용.md",
+      "sha256": "ae671a01eb9226aa574629eab3c6c0d0315ab2d52e2117168c0b1b0aabb712a0",
+      "size": 8755
+    },
+    {
+      "path": "ai-drink/가이드/07_3벤더릴레이.md",
+      "sha256": "f374214c3661bc44591aecd67e68b48f715ba45c4d1aa89b0c52b6844c6f81ef",
+      "size": 7085
+    },
+    {
+      "path": "ai-drink/가이드/08_기록과백업.md",
+      "sha256": "7dc7eb15718cc28222808819532ab260f4b55610d90f4787f534277c8f0493c6",
+      "size": 3711
+    },
+    {
+      "path": "ai-drink/규칙/모범사례점검표.md",
+      "sha256": "377efe09d07a2ec3d130b2e509c26c37b61867b3a92470a4c3347bc119222b83",
+      "size": 7546
+    },
+    {
+      "path": "ai-drink/규칙/보안과권리.md",
+      "sha256": "2366d857b6595680f3a0a2216bf3a5e33f2b43eca5d14dca0098580a24fc515f",
+      "size": 3489
+    },
+    {
+      "path": "ai-drink/규칙/안내원칙.md",
+      "sha256": "dba3f520ac2ca8f9d088b24545f18dd1255c7b8ff29861e490b7010e02c9989a",
+      "size": 3928
+    },
+    {
+      "path": "ai-drink/드링크/문진표.md",
+      "sha256": "f58b176a79b0ea66bcb5963eb35d3c55668d1a2a09c86ed12d22ff8a78079c14",
+      "size": 9796
+    },
+    {
+      "path": "ai-drink/드링크/변경이력.md",
+      "sha256": "ce75aac22a6311f100787b85a4a221d3e94863eb8a9376e43075334f983604c9",
+      "size": 14556
+    },
+    {
+      "path": "ai-drink/드링크/설치업데이트절차.md",
+      "sha256": "6e4aebf75e15abef6c468ac446cf4aa24968385fddecf35ebe232308e6ef85ee",
+      "size": 23700
+    },
+    {
+      "path": "ai-drink/드링크/아키텍처.md",
+      "sha256": "0b34ceaaba9072eb102de0934e2a40280c3b40d75809e629511f9ad796dd38cb",
+      "size": 7345
+    },
+    {
+      "path": "ai-drink/드링크/피드백보내기.md",
+      "sha256": "06b25d5ec052119fa8128a21798beb485cf3148fbd989bb1cd43f9f8e3fb8383",
+      "size": 16246
+    },
+    {
+      "path": "ai-drink/드링크/환경구축.md",
+      "sha256": "081d80439183e5db21e95ad0933ca15145bd59e83b8301a5e405a1f8ff975f9c",
+      "size": 9968
+    }
+  ]
+}

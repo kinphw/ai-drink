@@ -62,7 +62,7 @@ Connect your phone as **a remote control for your computer** instead, and you ca
 
 ## New versions
 
-Drop the new zip into the chat the same way. Only the changed parts are replaced; your edits, your notes (`내기록`, "my notes"), and anything you've built stay as they are.
+When a new version comes out, the AI checks now and then, tells you, and can download and update it if you want. If you downloaded it yourself, drop the new zip into the chat the same way. Only the changed parts are replaced; your edits, your notes (`내기록`, "my notes"), and anything you've built stay as they are.
 
 ## Feedback — all kinds welcome
 
