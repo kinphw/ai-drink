@@ -50,6 +50,9 @@
   .steps p{margin:4px 0 0;color:var(--muted)}
   .apps{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;padding:0;list-style:none}
   .apps li{all:unset;background:#EEF3FC;color:var(--blue-d);border-radius:8px;padding:3px 10px;font-size:14px}
+  .auto{background:#EEF3FC;border:2px solid var(--blue);border-radius:16px;padding:14px 18px;margin-top:14px}
+  .auto b{color:var(--red);font-size:18px}
+  .auto p{margin:4px 0 0;color:var(--blue-d)}
   .pengu{display:flex;gap:16px;align-items:center;margin-top:16px}
   .pengu img{width:84px;height:84px;object-fit:cover;border-radius:50%;border:3px solid var(--blue)}
   .note{background:#FFF0F0;border:1px solid #F3C9CB;border-radius:14px;padding:12px 16px;margin-top:14px;font-size:15px}
@@ -103,7 +106,7 @@
   </div>
 
   <section>
-    <h2><span class="ko">꽂는 법 — 세 단계</span><span class="en">How to plug it in: three steps</span></h2>
+    <h2><span class="ko">꽂는 법 — 두 단계</span><span class="en">How to plug it in: two steps</span></h2>
     <ol class="steps">
       <li><b class="ko">내 컴퓨터용 AI 앱을 하나 준비해요</b><b class="en">Get an AI app that runs on your computer</b>
         <p class="ko">셋 중 무엇이든 돼요. 이미 쓰는 게 있으면 그걸로.</p><p class="en">Any one of these. If you already use one, use that.</p>
@@ -113,9 +116,12 @@
         </ul></li>
       <li><b class="ko">받은 zip을 그 앱 대화창에 끌어다 놓고 「설치해줘」</b><b class="en">Drag the zip into the app's chat and say "install this"</b>
         <p class="ko">압축 풀기부터 설치까지 AI가 해요. 처음에 한국어/English 중 무엇으로 할지 물어봐요.</p><p class="en">The AI unzips and installs everything. It first asks whether to continue in English or Korean.</p></li>
-      <li><b class="ko">펭귄이 반기면 시작! AI가 묻는 말에 답하면 끝</b><b class="en">A penguin says hi, then just answer the AI's questions</b>
-        <p class="ko">무슨 일을 하는지 묻고, 필요한 것부터 내 컴퓨터에 맞춰 지어 줘요. 설치하거나 설정을 바꿀 땐 꼭 먼저 물어봐요.</p><p class="en">It asks what you do and builds what you need first, fitted to your computer. It always asks before installing anything or changing settings.</p></li>
     </ol>
+    <div class="auto">
+      <b class="ko">끝! 그다음은 AI가 알아서</b><b class="en">That's it. The AI takes it from there</b>
+      <p class="ko">문진 → AI 활용 등급 → 내 수준·내 분야에 맞춰 구축. 설치하거나 설정을 바꿀 땐 꼭 먼저 물어봐요.</p>
+      <p class="en">Check-up → AI level → a setup built for your level and your field. It always asks before installing anything or changing settings.</p>
+    </div>
     <div class="pengu"><img src="assets/penguin.jpg" alt="penguin">
       <p class="muted ko">이 친구가 반겨 주면 시작된 거예요. 다 끝나면 AI가 알려 줘요.</p><p class="muted en">When this little guy shows up, it has started. The AI tells you when it's done.</p></div>
     <p class="note ko">⚠ claude.ai·chatgpt.com 같은 <b>웹 채팅에서는 안 돼요.</b> 내 컴퓨터에 환경을 짓는 거라 내 컴퓨터에서 도는 AI 앱이 필요해요.</p>
