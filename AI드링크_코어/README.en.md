@@ -2,7 +2,7 @@
 
 ![AI Drink](ai-drink/assets/cover.png)
 
-For people who want to use AI *well* without getting lost in setup. Drop it in, and your AI walks you through the rest.
+**Want to use AI well but not sure how? Plug in this starter pack and it helps you get there on its own. All kinds of feedback welcome!**
 
 > Think of it like an additive you pour into an engine, except you feed it to your AI. If you've only used AI in a browser so far, this helps you set up **your own AI workspace on your computer**, with the AI doing the building and explaining as you go.
 
@@ -15,15 +15,15 @@ For people who want to use AI *well* without getting lost in setup. Drop it in, 
 
 | | What | What it does |
 |---|---|---|
-| 1 | **Connect your folders** | The AI reads and organizes files on your computer and saves the results there |
-| 2 | **Tell the AI about your work** | Write down what you do and how your documents should look once, so you don't have to explain it every time |
-| 3 | **Let the AI fetch what you need** | The AI looks up public sources like laws, statistics, and filings while you chat |
-| 4 | **Search your own pile of documents** | The AI searches your files by meaning, not just keywords, and cites what it finds |
-| 5 | **Collect daily updates for you** | The AI gathers new posts from sites you check every day and saves them on your computer |
-| 6 | **Send work from your phone** | Send a task from your phone to the AI on your computer while you're away and get the result back |
-| 7 | **Have AIs check each other** | Claude, ChatGPT, and Gemini review each other's answers |
+| 1 | **Connect your computer** | Lets the AI read, organize, and create files in your folders |
+| 2 | **Teach it your work** | Saves your job and document standards as instructions so you don't keep repeating yourself |
+| 3 | **MCP connections** | Lets the AI look up public data (laws, statistics, filings) right inside the chat |
+| 4 | **Search your documents (RAG)** | Searches your own pile of documents by meaning and cites them |
+| 5 | **Auto-collect** | Pulls material from websites you check every day and saves it on your computer |
+| 6 | **Use it from your phone** | Sends work to the AI on your computer from your phone while you're away |
+| 7 | **Three-AI relay** | Has Claude, ChatGPT (Codex), and Gemini review each other |
 
-You don't need to know terms like MCP or RAG. The AI explains them in plain language when they come up, and you decide what you want to set up.
+Never heard of MCP or RAG? That's fine. You don't need to know any of it: plug it in and the AI builds and improves your setup for you.
 
 You don't need all of it. The AI asks what you do first and suggests where to start.
 
@@ -56,7 +56,7 @@ Connect your phone as **a remote control for your computer** instead, and you ca
 
 Drop the new zip into the chat the same way. Only the changed parts are replaced; your edits, your notes (`내기록`, "my notes"), and anything you've built stay as they are.
 
-## Feedback
+## Feedback — all kinds welcome
 
 After installing, the AI asks whether to send the author what it ran into during the install. About a week later, when you finish a task, it checks in once to see how it's going (five questions, ~2 minutes). It shows you everything it would send, and **sends it only if you say "send"**. No names, contacts, or work content. Say "no thanks" and it won't ask again. You can also say "send drink feedback" anytime.
 
