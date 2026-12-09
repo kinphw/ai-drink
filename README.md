@@ -8,7 +8,7 @@
 
 ## 받기
 
-**[AI-Drink-core-v0.3.2.zip 내려받기](https://github.com/kinphw/ai-drink/releases/download/v0.3.2/AI-Drink-core-v0.3.2.zip)** · [모든 판](https://github.com/kinphw/ai-drink/releases)
+**[AI-Drink-core-v0.3.3.zip 내려받기](https://github.com/kinphw/ai-drink/releases/download/v0.3.3/AI-Drink-core-v0.3.3.zip)** · [모든 판](https://github.com/kinphw/ai-drink/releases)
 
 ## 설치 방법
 
@@ -17,6 +17,8 @@
    - **Codex**: ChatGPT 계정으로 로그인하는 OpenAI 앱입니다.
    - **Antigravity**: 구글 계정으로 로그인하는 구글 앱입니다.
 2. 내려받은 zip 파일을 앱 대화창에 **끌어다 놓고 "설치해줘"**라고 입력합니다. 압축 풀기부터 설치까지 AI가 진행하며, 펭귄이 반겨 주면 끝입니다.
+
+설치가 끝나면 AI가 꿀팁 두 가지를 알려 줍니다. 컴퓨터가 잠들지 않게 해 두고 폰에 Claude 앱을 깔아 두면, 밖에서도 폰으로 내 컴퓨터의 AI에게 일을 시키고 결과를 받아 볼 수 있습니다.
 
 > claude.ai나 chatgpt.com 같은 **웹 채팅에서는 안 됩니다.** 내 컴퓨터에 환경을 만드는 방식이라 로컬에서 실행되는 AI 앱이 필요합니다.
 
