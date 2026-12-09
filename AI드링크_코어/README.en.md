@@ -17,7 +17,7 @@
 |---|---|---|
 | 1 | **Connect your computer** | Lets the AI read, organize, and create files in your folders |
 | 2 | **Teach it your work** | Saves your job and document standards as instructions so you don't keep repeating yourself |
-| 3 | **MCP connections** | Lets the AI look up public data (laws, statistics, filings) right inside the chat |
+| 3 | **MCP connections** | The AI uses your check-up answers to find and connect a knowledge base for your field, then looks things up as you chat. (e.g. laws, statistics, filings) |
 | 4 | **Search your documents (RAG)** | Searches your own pile of documents by meaning and cites them |
 | 5 | **Auto-collect** | Pulls material from websites you check every day and saves it on your computer |
 | 6 | **Use it from your phone** | Sends work to the AI on your computer from your phone while you're away |
