@@ -14,13 +14,13 @@ There is no installer program or executable inside, just **Markdown blueprints a
 
 ## Install
 
-At the start, the AI asks whether to continue in **English or Korean**. The guides inside are written in Korean, but the AI talks to you in your language and adapts Korea-specific examples to where you live. It is built and tested on Windows; on macOS the AI adapts the steps (experimental).
+At the start, the AI asks whether you want to continue in **English or Korean**. The guides inside are written in Korean, but the AI talks to you in your language and adapts Korea-specific examples to where you live. Tested on Windows with the Claude desktop app (Code tab). Codex, Antigravity, and macOS are experimental, and the AI adapts the steps for them.
 
 1. Install **an AI app that runs on your computer**. Any one of these works:
    - **Claude desktop app**: open the **Code** tab at the top (needs a paid Pro plan or higher). The guides were written for this app.
    - **Codex**: OpenAI's app, signed in with a ChatGPT account.
    - **Antigravity**: Google's app, signed in with a Google account.
-2. **Drag the zip into the app's chat and say "install this".** The AI unzips the files and handles the install. Once a penguin greets you, you're done.
+2. **Drag the zip file into the app's chat and say "install this".** The AI unzips the files and handles the installation. A penguin greets you when it starts, and the AI lets you know when it's done.
 
 > This doesn't work in **web chats** like claude.ai or chatgpt.com. Because it builds a workspace on your computer, it needs an AI app running locally.
 
@@ -38,13 +38,15 @@ Connect your phone as **a remote control for your computer** instead, and you ca
 
 | | What | What it does |
 |---|---|---|
-| 1 | **Connect your computer** | Lets the AI read, organize, and save files in your folders |
-| 2 | **Teach it your work** | Saves your job and document rules as instructions so you don't have to repeat yourself |
-| 3 | **MCP connections** | Lets the AI look up public data (laws, statistics, filings) right inside the chat |
-| 4 | **Search your documents (RAG)** | Searches your own documents by meaning and cites them |
-| 5 | **Auto-collect** | Pulls material from websites you check daily |
-| 6 | **Remote from your phone** | Sends work to your computer's AI while you're away |
-| 7 | **Three-AI relay** | Has Claude, ChatGPT (Codex), and Gemini review each other's work |
+| 1 | **Connect your folders** | The AI reads and organizes files on your computer and saves the results there |
+| 2 | **Tell the AI about your work** | Write down what you do and how your documents should look once, so you don't have to explain it every time |
+| 3 | **Let the AI fetch what you need** | The AI looks up public sources like laws, statistics, and filings while you chat |
+| 4 | **Search your own pile of documents** | The AI searches your files by meaning, not just keywords, and cites what it finds |
+| 5 | **Collect daily updates for you** | The AI gathers new posts from sites you check every day and saves them on your computer |
+| 6 | **Send work from your phone** | Send a task from your phone to the AI on your computer while you're away and get the result back |
+| 7 | **Have AIs check each other** | Claude, ChatGPT, and Gemini review each other's answers |
+
+You don't need to know terms like MCP or RAG. The AI explains them in plain language when they come up, and you decide what you want to set up.
 
 You don't need all of it. The AI asks what you do first and suggests where to start.
 
