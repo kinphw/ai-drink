@@ -50,7 +50,7 @@ Connect your phone as **a remote control for your computer** instead, and you ca
 |---|---|---|
 | 1 | **Connect your computer** | Lets the AI read, organize, and save files in your folders |
 | 2 | **Teach it your work** | Saves your job and document rules as instructions so you don't have to repeat yourself |
-| 3 | **MCP connections** | Lets the AI look up public data (laws, statistics, filings) right inside the chat |
+| 3 | **MCP connections** | The AI uses your check-up answers to find and connect a knowledge base for your field, then looks things up as you chat. (e.g. laws, statistics, filings) |
 | 4 | **Search your documents (RAG)** | Searches your own documents by meaning and cites them |
 | 5 | **Auto-collect** | Pulls material from websites you check daily |
 | 6 | **Remote from your phone** | Sends work to your computer's AI while you're away |
