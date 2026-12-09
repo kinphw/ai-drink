@@ -26,6 +26,14 @@ At the start, the AI asks whether you want to continue in **English or Korean**.
 
 > This doesn't work in **web chats** like claude.ai or chatgpt.com. Because it builds a workspace on your computer, it needs an AI app running locally.
 
+## 🏋️ First, a quick check-up: your AI level from ★1 to ★5
+
+Once it's installed, the AI asks you a few questions, like your first visit to a gym: how often you use AI, where you use it, and what field you work in. Then it checks your actual computer, rates your AI skill from ★1 Beginner to ★5 Master, and starts from where you are. If you already use AI well, it refines what you have instead of reinstalling. And if you're better at this than the author, it asks what it can learn from you.
+
+It also connects sources from your field. Whether you work in accounting, law, marketing, or design, it lets the AI look up public data directly (MCP), gather daily updates on its own (auto-collect), and search your own documents by meaning (RAG).
+
+Later on, just say "check my level" to get rated again. Level up!
+
 ## Using it from your phone (worth setting up)
 
 If you use AI on your phone, one catch: **starting a new chat in the Claude phone app won't use the workspace this builds.** It's just plain web AI.

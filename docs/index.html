@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI드링크 — AI를 잘 쓰게 도와주는 스타터팩 | AI Drink</title>
-<meta name="description" content="AI를 잘 쓰고 싶지만 잘 모르겠는 사람이 꽂으면 잘 쓸 수 있게 알아서 도와주는 스타터팩! 무료 · 한국어/English · 모든 종류의 피드백 환영">
+<meta name="description" content="AI를 잘 쓰고 싶지만 잘 모르겠는 사람이 꽂으면 잘 쓸 수 있게 알아서 도와주는 스타터팩! 무료 · AI 활용 등급 ★1~★5 진단 · 한국어/English · 모든 종류의 피드백 환영">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kinphw.github.io/ai-drink/">
 <meta property="og:title" content="AI드링크 · AI Drink — 꽂으면 알아서 도와주는 AI 스타터팩">
@@ -53,6 +53,9 @@
   .pengu{display:flex;gap:16px;align-items:center;margin-top:16px}
   .pengu img{width:84px;height:84px;object-fit:cover;border-radius:50%;border:3px solid var(--blue)}
   .note{background:#FFF0F0;border:1px solid #F3C9CB;border-radius:14px;padding:12px 16px;margin-top:14px;font-size:15px}
+  .levels{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0 0 14px;list-style:none}
+  .levels li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;display:flex;flex-direction:column;align-items:center;min-width:96px}
+  .levels b{color:#E8A400;letter-spacing:1px}
   .must{background:#EEF3FC;border:2px solid var(--blue);border-radius:18px;padding:20px}
   .must h2{margin-bottom:8px}
   .must ul{margin:10px 0 0;padding-left:20px}
@@ -117,6 +120,20 @@
       <p class="muted ko">이 친구가 반겨 주면 시작된 거예요. 다 끝나면 AI가 알려 줘요.</p><p class="muted en">When this little guy shows up, it has started. The AI tells you when it's done.</p></div>
     <p class="note ko">⚠ claude.ai·chatgpt.com 같은 <b>웹 채팅에서는 안 돼요.</b> 내 컴퓨터에 환경을 짓는 거라 내 컴퓨터에서 도는 AI 앱이 필요해요.</p>
     <p class="note en">⚠ It <b>doesn't work in web chats</b> like claude.ai or chatgpt.com. It builds a workspace on your computer, so it needs an AI app running locally.</p>
+  </section>
+
+  <section>
+    <h2>🏋️ <span class="ko">처음엔 문진부터, AI 활용 등급 ★1~★5</span><span class="en">First, a quick check-up: your AI level from ★1 to ★5</span></h2>
+    <ul class="levels">
+      <li><b>★</b><span class="ko">입문</span><span class="en">Beginner</span></li>
+      <li><b>★★</b><span class="ko">스타터</span><span class="en">Starter</span></li>
+      <li><b>★★★</b><span class="ko">레귤러</span><span class="en">Regular</span></li>
+      <li><b>★★★★</b><span class="ko">프로</span><span class="en">Pro</span></li>
+      <li><b>★★★★★</b><span class="ko">마스터</span><span class="en">Master</span></li>
+    </ul>
+    <p class="ko">설치가 끝나면 헬스장 첫 상담처럼 AI가 몇 가지를 물어봐요. AI를 얼마나, 어디서 쓰는지, 어떤 분야 일을 하는지요. 그다음 실제 컴퓨터를 살펴보고 AI 활용 등급을 ★1 입문부터 ★5 마스터까지 매긴 뒤, 그 등급에 맞는 곳부터 시작해요. 이미 잘 쓰는 분이라면 새로 깔지 않고 다듬기만 하고, 만든 사람보다 잘하는 분께는 배울 점을 여쭤봐요.</p><p class="en">Once it's installed, the AI asks you a few questions, like your first visit to a gym: how often you use AI, where you use it, and what field you work in. Then it checks your actual computer, rates your AI skill from ★1 Beginner to ★5 Master, and starts from where you are. If you already use AI well, it refines what you have instead of reinstalling. And if you're better at this than the author, it asks what it can learn from you.</p>
+    <p class="ko">내 분야 자료도 연결해 줘요. 회계·법률·마케팅·디자인처럼 하는 일에 맞춰 공개 자료는 AI가 직접 찾아보고(MCP), 매일 올라오는 자료는 알아서 모아 두고(자동 수집), 갖고 있는 문서는 뜻으로 찾을 수 있게(RAG) 해 줘요.</p><p class="en">It also connects sources from your field. Whether you work in accounting, law, marketing, or design, it lets the AI look up public data directly (MCP), gather daily updates on its own (auto-collect), and search your own documents by meaning (RAG).</p>
+    <p class="muted ko">나중에 "내 등급 봐 줘"라고 말하면 다시 매겨 주고, 등급이 오르면 레벨업이에요!</p><p class="muted en">Later on, just say "check my level" to get rated again. Level up!</p>
   </section>
 
   <section>
