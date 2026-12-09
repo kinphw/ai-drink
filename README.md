@@ -8,7 +8,7 @@
 
 ## 받기
 
-**[AI-Drink-core-v0.3.4.zip 내려받기](https://github.com/kinphw/ai-drink/releases/download/v0.3.4/AI-Drink-core-v0.3.4.zip)** · [모든 판](https://github.com/kinphw/ai-drink/releases)
+**[최신판 내려받기 (zip)](https://github.com/kinphw/ai-drink/releases/latest/download/AI-Drink-core.zip)** · [판별 변경 내용](https://github.com/kinphw/ai-drink/releases)
 
 ## 설치 방법
 
